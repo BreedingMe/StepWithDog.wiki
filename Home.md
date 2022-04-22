@@ -7,7 +7,7 @@
 
 ### 와이어 프레임
 
-![와이어 프레임](https://user-images.githubusercontent.com/103922738/164478064-82e5b9b0-4098-4917-a26b-5cb7c0ceb53e.png)
+![와이어 프레임](https://user-images.githubusercontent.com/103922744/164586391-94ca6a0e-9ca5-4d12-ab52-afa891785fef.png)
 
 ### API 명세표
 
